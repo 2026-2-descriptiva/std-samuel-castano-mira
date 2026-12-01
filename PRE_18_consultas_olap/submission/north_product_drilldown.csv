@@ -1,0 +1,13 @@
+category,product,lines,units,gross_sales,net_sales,rank_in_category
+Oficina,Producto 5,16,44,15400,14822.5,1
+Oficina,Producto 7,15,52,12480,11952.0,2
+Oficina,Producto 8,18,53,9540,9306.0,3
+Oficina,Producto 6,12,31,8990,8758.0,4
+Servicios,Producto 9,20,56,51520,50646.0,1
+Servicios,Producto 10,13,38,27740,27265.5,2
+Servicios,Producto 12,8,20,9800,9604.0,3
+Servicios,Producto 11,4,9,5490,5337.5,4
+Tecnología,Producto 2,17,54,34560,33312.0,1
+Tecnología,Producto 1,9,27,21060,20007.0,2
+Tecnología,Producto 4,13,33,15180,14766.0,3
+Tecnología,Producto 3,8,18,9180,9103.5,4

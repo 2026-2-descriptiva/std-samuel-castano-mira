@@ -1,0 +1,9 @@
+kpi_id,kpi_name,owner,tests_run,tests_passed,failed_tests,decision,rationale
+K01,Ventas brutas,Direccion Comercial,4,4,,publicar,Todas las pruebas de calidad pasan
+K02,Ventas netas,Direccion Comercial,5,5,,publicar,Todas las pruebas de calidad pasan
+K03,Descuento total,Direccion Comercial,3,3,,publicar,Todas las pruebas de calidad pasan
+K04,Tasa de descuento,Direccion Comercial,3,3,,publicar,Todas las pruebas de calidad pasan
+K05,Pedidos,Operaciones,3,3,,publicar,Todas las pruebas de calidad pasan
+K06,Ticket promedio,Direccion Comercial,3,3,,publicar,Todas las pruebas de calidad pasan
+K07,Unidades vendidas,Operaciones,4,4,,publicar,Todas las pruebas de calidad pasan
+K08,Clientes activos,Marketing,4,4,,publicar,Todas las pruebas de calidad pasan

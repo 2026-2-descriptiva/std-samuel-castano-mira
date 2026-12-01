@@ -1,0 +1,14 @@
+kpi_id,metric,source_file,source_column,mart_table,mart_column,transformation
+K01,Ventas brutas,order_lines.csv,quantity,fact_sales,quantity,producto con unit_price
+K01,Ventas brutas,products.csv,unit_price,dim_product,unit_price,gross_sales = quantity * unit_price; SUM
+K02,Ventas netas,order_lines.csv,discount_pct,fact_sales,discount_pct,net_sales = gross_sales * (1 - discount_pct); SUM
+K02,Ventas netas,order_lines.csv,quantity,fact_sales,net_sales,ver K01
+K03,Descuento total,order_lines.csv,discount_pct,fact_sales,"gross_sales, net_sales",SUM(gross_sales) - SUM(net_sales)
+K04,Tasa de descuento,order_lines.csv,discount_pct,fact_sales,"gross_sales, net_sales",K03 / K01
+K05,Pedidos,order_lines.csv,order_id,fact_sales,order_id,COUNT(DISTINCT order_id)
+K06,Ticket promedio,order_lines.csv,order_id,fact_sales,"order_id, net_sales",K02 / K05
+K07,Unidades vendidas,order_lines.csv,quantity,fact_sales,quantity,SUM(quantity)
+K08,Clientes activos,order_lines.csv,customer_id,fact_sales,customer_key,COUNT(DISTINCT customer_key) via dim_customer.customer_id
+K01-K08 (cortes),Dimensiones de analisis,customers.csv,"region, segment",dim_customer,"region, segment",join por customer_key
+K01-K08 (cortes),Dimensiones de analisis,products.csv,category,dim_product,category,join por product_key
+K01-K08 (cortes),Dimensiones de analisis,order_lines.csv,order_date,dim_date,"year, month",join por date_key

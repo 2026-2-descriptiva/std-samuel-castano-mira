@@ -1,0 +1,30 @@
+kpi_id,test_name,description,expected,observed,result
+K01,reconciliacion_mart_vs_csv,El valor en el mart coincide con el recalculado desde los CSV,694560,694560.0,pass
+K02,reconciliacion_mart_vs_csv,El valor en el mart coincide con el recalculado desde los CSV,672990.5,672990.5,pass
+K03,reconciliacion_mart_vs_csv,El valor en el mart coincide con el recalculado desde los CSV,21569.5,21569.5,pass
+K04,reconciliacion_mart_vs_csv,El valor en el mart coincide con el recalculado desde los CSV,0.0311,0.0311,pass
+K05,reconciliacion_mart_vs_csv,El valor en el mart coincide con el recalculado desde los CSV,240,240.0,pass
+K06,reconciliacion_mart_vs_csv,El valor en el mart coincide con el recalculado desde los CSV,2804.1271,2804.1271,pass
+K07,reconciliacion_mart_vs_csv,El valor en el mart coincide con el recalculado desde los CSV,1352,1352.0,pass
+K08,reconciliacion_mart_vs_csv,El valor en el mart coincide con el recalculado desde los CSV,60,60.0,pass
+K01,sin_valores_negativos,No hay medidas negativas ni cantidades <= 0,0,0.0,pass
+K02,sin_valores_negativos,No hay medidas negativas ni cantidades <= 0,0,0.0,pass
+K07,sin_valores_negativos,No hay medidas negativas ni cantidades <= 0,0,0.0,pass
+K02,neto_menor_o_igual_bruto,net_sales <= gross_sales en toda linea,0,0.0,pass
+K03,neto_menor_o_igual_bruto,net_sales <= gross_sales en toda linea,0,0.0,pass
+K04,descuento_en_rango,discount_pct entre 0 y 1,0,0.0,pass
+K04,tasa_en_rango,"La tasa de descuento esta en [0, 1]","[0,1]",0.0311,pass
+K03,descuento_no_negativo,El descuento total no es negativo,>=0,21569.5,pass
+K01,sin_nulos_en_hechos,Llaves y medidas de fact_sales no nulas,0,0.0,pass
+K02,sin_nulos_en_hechos,Llaves y medidas de fact_sales no nulas,0,0.0,pass
+K05,sin_nulos_en_hechos,Llaves y medidas de fact_sales no nulas,0,0.0,pass
+K06,sin_nulos_en_hechos,Llaves y medidas de fact_sales no nulas,0,0.0,pass
+K07,sin_nulos_en_hechos,Llaves y medidas de fact_sales no nulas,0,0.0,pass
+K08,sin_nulos_en_hechos,Llaves y medidas de fact_sales no nulas,0,0.0,pass
+K05,grano_unico,"(order_id, line_id) sin duplicados",0,0.0,pass
+K06,grano_unico,"(order_id, line_id) sin duplicados",0,0.0,pass
+K01,integridad_referencial,Toda llave de fact_sales existe en su dimension,0,0.0,pass
+K02,integridad_referencial,Toda llave de fact_sales existe en su dimension,0,0.0,pass
+K07,integridad_referencial,Toda llave de fact_sales existe en su dimension,0,0.0,pass
+K08,integridad_referencial,Toda llave de fact_sales existe en su dimension,0,0.0,pass
+K08,activos_menor_o_igual_universo,Clientes activos <= clientes en dim_customer,60,60.0,pass

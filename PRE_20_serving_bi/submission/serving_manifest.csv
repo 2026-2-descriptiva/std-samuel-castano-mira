@@ -1,0 +1,6 @@
+object_name,object_type,location,row_count,column_count,checksum_sha256,generated_at
+v_kpi_summary,view,bi_serving.db,1,6,93460774d0f8c90a09c69c802218c0e43ea6ccd562b44981d9910bbef5d7dfc7,2024-12-29
+v_monthly_sales,view,bi_serving.db,12,4,783c05366694b52cbcbecbf65d03a29b8783e76fd7c471e46a7f4ecb4970b088,2024-12-29
+v_region_category,view,bi_serving.db,9,4,0c56638975542395b2d63baba0c0defbd9fb8b29b4b3a52fbcc1805ae430192b,2024-12-29
+dashboard_sales,table,bi_serving.db,229,14,2a86e44e644dcff0eb8ff0b237cb22ae4c8ab69d66a0be01f458c0873740e1eb,2024-12-29
+dashboard_sales.csv,file,dashboard_sales.csv,229,14,05972b81e7965a81791c0251b12937dc314c46b255f893653872e797ba26ebe5,2024-12-29

@@ -1,0 +1,9 @@
+kpi_id,kpi_name,definition,formula,owner,granularity,unit
+K01,Ventas brutas,"Valor de venta a precio de lista, antes de descuentos",SUM(quantity * unit_price),Direccion Comercial,linea de venta,COP
+K02,Ventas netas,Valor de venta despues de descuentos,SUM(quantity * unit_price * (1 - discount_pct)),Direccion Comercial,linea de venta,COP
+K03,Descuento total,Valor concedido en descuentos,ventas_brutas - ventas_netas,Direccion Comercial,linea de venta,COP
+K04,Tasa de descuento,Proporcion de la venta bruta cedida en descuentos,descuento_total / ventas_brutas,Direccion Comercial,"mes, region",ratio 0-1
+K05,Pedidos,Numero de pedidos distintos,COUNT(DISTINCT order_id),Operaciones,pedido,pedidos
+K06,Ticket promedio,Venta neta media por pedido,ventas_netas / pedidos,Direccion Comercial,pedido,COP/pedido
+K07,Unidades vendidas,Total de unidades despachadas,SUM(quantity),Operaciones,linea de venta,unidades
+K08,Clientes activos,Clientes con al menos una compra en el periodo,COUNT(DISTINCT customer_id),Marketing,cliente,clientes
